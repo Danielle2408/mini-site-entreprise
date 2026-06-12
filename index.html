@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVision Cameroun — Solutions Informatiques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">TechVision</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="burger" id="burger">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Solutions Informatiques <span class="highlight">Innovantes</span></h1>
+            <p>TechVision Cameroun vous accompagne dans votre transformation numérique.</p>
+            <a href="#services" class="btn-primary">Découvrir nos services</a>
+        </div>
+    </section>
+    <section id="services" class="services">
+        <h2 class="section-title">Nos Services</h2>
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Développement Web</h3>
+                <p>Création de sites et applications web modernes, rapides et responsives.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3>Cybersécurité</h3>
+                <p>Protection de vos systèmes et données contre les menaces numériques.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">☁️</div>
+                <h3>Cloud & DevOps</h3>
+                <p>Migration cloud, CI/CD et automatisation de vos infrastructures.</p>
+            </div>
+        </div>
+    </section>
+    <section class="carousel-section">
+        <h2 class="section-title">Nos Réalisations</h2>
+        <div class="carousel" id="carousel">
+            <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-slide">🏢 Site E-commerce — Douala</div>
+                <div class="carousel-slide">📱 Application Mobile — Yaoundé</div>
+                <div class="carousel-slide">🔐 Audit Sécurité — Bafoussam</div>
+                <div class="carousel-slide">☁️ Migration Cloud — Garoua</div>
+            </div>
+            <button class="carousel-btn prev" id="prevBtn">&#10094;</button>
+            <button class="carousel-btn next" id="nextBtn">&#10095;</button>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contactez-nous</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <p>📍 Yaoundé, Cameroun</p>
+                <p>📞 +237 6XX XXX XXX</p>
+                <p>✉️ contact@techvision-cm.com</p>
+            </div>
+            <div class="contact-form">
+                <input type="text" placeholder="Votre nom" class="form-input">
+                <input type="email" placeholder="Votre email" class="form-input">
+                <textarea placeholder="Votre message" class="form-textarea"></textarea>
+                <button class="btn-primary" id="sendBtn">Envoyer</button>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>© 2025 TechVision Cameroun — Tous droits réservés</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
